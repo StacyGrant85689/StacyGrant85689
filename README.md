@@ -1,16 +1,17 @@
-## Hi there 👋
+# Howdy, I'm StacyGrant85689 🧪
 
-<!--
-**StacyGrant85689/StacyGrant85689** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer · native Swedish, fluent Thai
 
-Here are some ideas to get you started:
+Hey, I'm a technical writer. Enjoys fermentation. 💡
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About me:** Software engineer · Rust & WebAssembly.
+
+**Things I'm into:** databases and open source
+
+**Tech I use:** `Python & PyTorch` · `Rust & WebAssembly` · `Python & Flask` · `Zig` · `TypeScript & React`
+
+**Spoken languages:** Speaks Greek
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
